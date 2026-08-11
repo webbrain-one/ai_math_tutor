@@ -1,4 +1,5 @@
 
+
 # AI Math Tutor
 
 An intelligent educational platform that provides step-by-step problem solving, interactive learning, and personalized math instruction. The system combines symbolic mathematics computation with AI-powered explanations to help students understand mathematical concepts across various domains including algebra, calculus, linear algebra, and AI/ML mathematics.
@@ -315,4 +316,5 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - Mathematical computation powered by SymPy, NumPy, and SciPy
 - AI explanations powered by OpenAI API
 - Visualizations created with Matplotlib and Plotly
+- Mathematical notation rendering powered by KaTeX
 - UI components from Material-UI
